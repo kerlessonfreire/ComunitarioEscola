@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Portal Escolar Comunitário</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Importa o CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="top-bar">
+      <div class="logo">Portal Escolar Comunitário</div>
+      <nav>
+        <ul>
+          <li><a href="#inicio" class="nav-link ativo">Início</a></li>
+          <li><a href="#eventos" class="nav-link">Eventos</a></li>
+          <li><a href="#avisos" class="nav-link">Avisos</a></li>
+          <li><a href="#inscricao" class="nav-link">Inscrição</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section id="inicio">
+    <div class="container">
+      <h1 class="titulo-principal">Bem-vindo ao Portal da Escola</h1>
+      <p class="subtitulo">
+        Acompanhe aqui as últimas novidades, avisos e eventos da CMEI Senador Álvaro Botelho Maia.
+      </p>
+
+      <div class="cards-inicio">
+        <div class="card-inicio">
+          <div class="tag">Avisos</div>
+          <h3>Campanha de Leitura</h3>
+          <p>Incentivo à leitura com contação de histórias e empréstimo de livros.</p>
+          <button class="btn-card" data-section="avisos">Ver avisos</button>
+        </div>
+
+        <div class="card-inicio">
+          <div class="tag">Eventos</div>
+          <h3>Reunião de Pais – 05/11 às 9h</h3>
+          <p>Apresentação do Portal Escolar Comunitário e troca de informações.</p>
+          <button class="btn-card" data-section="eventos">Ver eventos</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="eventos">
+    <div class="container">
+      <h2>Eventos Escolares</h2>
+
+      <div class="lista-eventos">
+        <article class="evento">
+          <div class="evento-titulo">Festa Junina</div>
+          <div class="evento-data">23 de junho de 2025</div>
+          <p>Comidas típicas, quadrilhas e apresentações das turmas.</p>
+        </article>
+
+        <article class="evento">
+          <div class="evento-titulo">Feira de Ciências</div>
+          <div class="evento-data">30 de agosto de 2025</div>
+          <p>Projetos científicos feitos pelos alunos da escola.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="avisos" style="background: #f5f5f5;">
+    <div class="container">
+      <h2>Avisos e Comunicados</h2>
+
+      <div class="lista-avisos">
+        <article class="aviso">
+          <div class="aviso-titulo">Semana da Criança</div>
+          <p>Atividades lúdicas, brincadeiras e momentos de integração com as famílias.</p>
+        </article>
+
+        <article class="aviso">
+          <div class="aviso-titulo">Oficina de Música</div>
+          <p>Inscrições abertas para atividades de canto e expressão corporal.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="inscricao">
+    <div class="container">
+      <h2>Inscrição e Participação</h2>
+      <p>Preencha o formulário abaixo para se inscrever em um evento da escola.</p>
+
+      <div class="form-card">
+        <form id="formInscricao">
+          <div class="form-group">
+            <label for="nome">Nome do responsável</label>
+            <input type="text" id="nome" name="nome" required>
+          </div>
+
+          <div class="form-group">
+            <label for="email">E-mail (opcional)</label>
+            <input type="email" id="email" name="email">
+          </div>
+
+          <div class="form-group">
+            <label for="evento">Evento</label>
+            <select id="evento" name="evento" required>
+              <option value="">Selecione um evento</option>
+              <option value="festa_junina">Festa Junina</option>
+              <option value="feira_ciencias">Feira de Ciências</option>
+              <option value="reuniao_pais">Reunião de Pais</option>
+            </select>
+          </div>
+
+          <button type="submit">Inscrever</button>
+          <div class="msg-sucesso" id="msgSucesso">
+            Inscrição registrada com sucesso! ✅
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    Portal Escolar Comunitário – Projeto de Extensão <br>
+    © <span id="anoAtual"></span> – Ciência da Computação
+  </footer>
+
+  <!-- Importa o JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>ß
