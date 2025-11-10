@@ -1,3 +1,2 @@
-# EscolaComunitaria
-# EscolaComunitaria
+
 # EscolaComunitaria
